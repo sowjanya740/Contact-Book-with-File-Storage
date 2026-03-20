@@ -1,0 +1,13 @@
+def add_contact():
+    name = input("Name: ")
+    phone = input("Phone: ")
+
+    with open("contacts.txt", "a") as f:
+        f.write(name + "," + phone + "\n")
+
+def view_contacts():
+    with open("contacts.txt", "r") as f:
+        print(f.read())
+
+add_contact()
+view_contacts()
